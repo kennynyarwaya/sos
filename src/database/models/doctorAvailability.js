@@ -18,7 +18,7 @@ DoctorAvailability.init({
         allowNull: false,
     },
     availableTimeSlots: {
-        type: DataTypes.JSON,
+        type: DataTypes.TEXT,
         allowNull: false,
     },
     createdAt: {
